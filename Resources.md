@@ -12,5 +12,5 @@ http://www.maptiler.com/
 http://wiki.openstreetmap.org/wiki/Tiles  
 
 ##Ideas
-Pinterest
+Pinterest  
 Trello
