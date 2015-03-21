@@ -7,7 +7,7 @@ There are a few sources of map data, each with pros and cons, and degrees of ope
 
 ##Frameworks
 
-leaflet.js
+leaflet.js  
 http://www.maptiler.com/  
 http://wiki.openstreetmap.org/wiki/Tiles  
 
