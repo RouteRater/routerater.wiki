@@ -8,8 +8,8 @@ There are a few sources of map data, each with pros and cons, and degrees of ope
 ##Frameworks
 
 leaflet.js
-http://www.maptiler.com/
-http://wiki.openstreetmap.org/wiki/Tiles
+http://www.maptiler.com/  
+http://wiki.openstreetmap.org/wiki/Tiles  
 
 ##Ideas
 Pinterest
