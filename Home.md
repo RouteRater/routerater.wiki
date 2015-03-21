@@ -6,5 +6,5 @@ The project wiki is a place for explaining how the application works, putting do
 
 see also:
 
-issues
-blog
+link to issues  
+link to blog
