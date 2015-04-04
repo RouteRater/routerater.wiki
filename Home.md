@@ -1,5 +1,3 @@
-#Home
-
 Welcome to _RouteRater_ (working-title), a web-application to help cyclists find and rate cycling routes in their local area.
 
 The project is currently in prototype; this [blog post](http://slowe.github.io/routerater/blog/Introducing-Route-Rater.html "Introducing Route-Rater") explains the background.
