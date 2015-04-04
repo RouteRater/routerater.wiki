@@ -1,10 +1,17 @@
-Welcome to the routerater wiki!
+#Home
 
-![](https://github.com/slowe/routerater/wiki/images/you_are_here.jpg)
+Welcome to _RouteRater_ (working-title), a web-application to help cyclists find and rate cycling routes in their local area.
 
-This is a place for explaining how the application works, putting down ideas and refining them. It's more of a static, coherent and structured archive than GitHub issues, which is designed to identify bugs, propose feature requests and generally be a place for conversation and collaboration.
+The project is currently in prototype; this [blog post](http://slowe.github.io/routerater/blog/Introducing-Route-Rater.html "Introducing Route-Rater") explains the background.
 
-[for a blog post..]
+This wiki explains the current design process for the RouteRater concept, and is the main source of documentation for developers working with (or contributing to) the project.
+
+##Quick Navigation
+
+|About|User Interface|Design|
+|---|---|---|
+|The ideas behind the app. |Using the app and what it looks like.|How it works behind the scenes.|
+
 
 see also:
 
