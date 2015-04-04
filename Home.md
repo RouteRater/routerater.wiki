@@ -9,6 +9,8 @@ This wiki explains the current design process for the RouteRater concept, and is
 |About|User Interface|Design|
 |---|---|---|
 |The ideas behind the app. |Using the app and what it looks like.|How it works behind the scenes.|
+|[Concept](https://github.com/slowe/routerater/wiki/Concept)|[User Interface](https://github.com/slowe/routerater/wiki/User-Interface "User Interface")||
+
 
 
 see also:
