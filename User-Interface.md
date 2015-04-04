@@ -1,9 +1,16 @@
-...about the UI
+#Usage
 
-First idea was that user can just tap their phone and the app will detect that and record a 'moment'.
+How/when might the app be used?
 
-when they stop for a rest or at home, can revist those taps and describe them.
+- before going for a ride, figuring out where to go.
+- during the ride, recording events or observations (good and bad).
+- after cycling, reviewing the journey and adding qualitative info about the route.
 
-such a simple user experience.
+_DN. to explain more: what is the motivation to use this app? what problem / use case are we trying to solve?_
 
-perhaps cyclist can have a button on their handle bars that will trigger a moment, that the app will record and remember, so they can add context later.
+##Creating and Reviewing Events
+The initial idea was that a cyclist can just tap their phone and the app will detect that and record a 'moment' in the app.
+
+When they stop for a rest or at home, they can revist those taps and describe them in more detail.
+
+_DN: perhaps cyclist can have a button on their handle bars that will trigger a moment, that the app will record and remember, so they can add context later._
