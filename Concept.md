@@ -1,12 +1,5 @@
 This section explains the main ideas behind the app and what we want to achieve.
 
-- supported by WYCA and ODI-Leeds
-- hosted on GitHub
-- data sharing / open data
-- crowdsourcing
-- app community  
-
-
 - __For cyclists__  
 How can we provide cyclists with complex, experiential data in a friendly intuitive way? We don't want to bombard users with data, the interface and experience of using the app needs to be simple and fun.
 
@@ -20,4 +13,4 @@ There is potential to explore ways in which this data can be made available to L
 
 ---
 
-_DN. link here to pages describing the original open data event and presentation material outlining the concept_
+:star:_DN. link here to pages describing the original open data event and presentation material outlining the concept_
