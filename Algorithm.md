@@ -1,6 +1,15 @@
 #Overview
 In order to rate cycle routes and capture data about cyclist's experiences (good and bad) we'll need to design an algorithm that takes raw data and makes useful  information out of it. It needs to take into account the context of the data, its granularity and accuracy, and produce something that is both meaningful and presentable.
 
+__How do you rate a cycling journey?__  
+This is a complex and very subjective question but we can start to break it down by thinking about its various aspects:
+
+* Is it possible to rate a complete route (everything between a start and finish point, averaged into a single, simple star/smiley-rating?
+* What is the right level of granularity, e.g. street, street-segment between junctions, etc?
+* What is the most appropriate range of influence for a rating e.g. how precise is a location on the map? how big is a road junction? Many mapping apps suffer from the problem of having many points highlighted in a small region, which soon becomes unreadable.
+
+The answers to these questions will affect how individual ratings provided by cyclists are aggregated into a simple icon display in the application.
+
 ##Data Elements
 
 The first step is understanding all the data elements that we might potentially have access to.
@@ -13,10 +22,10 @@ An _event_ is defined by:
 
 ##Event History
 
-Date-stamp events:
+What is the process for updating the public map? How does it deal with changes to infrastructure (e.g. a pothole being filled will invalidate historical complaint data?) Does data become redundant, and if so, how is that process managed and displayed to the users?
 
 :star: 
-_DN. insert pic of timeline_
+_DN. insert pic of timeline showing date-stamped events:_
 
 What was a happy rating for a stretch of road a few months ago can change with road-works, potholes, lots of things. Some of these changes will be temporary but still influence a rating. When a pothole gets filled in by the council, how do we deal with the historical ratings that complained about it? We don't want to loose them, and the analytics of how quickly an infrastructure issue is fixed is good data, but at the same time the route rating needs to reflect the current situation.
 

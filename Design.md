@@ -20,7 +20,7 @@ The base data used in the prototype is open data (published on [Leeds Data Mill]
 
 The rating algorithm aims to take data about the quality of road and cycle path infrastructure and present it in a visually clear and concise way on a map. The source data will be from existing open datasets and crowdsourced reviews of cycle-routes.
 
-:star: DN. The algorithm will be described further on the project wiki page: [Algorithm](https://github.com/slowe/routerater/wiki/Algorithm "Algorithm")_
+:star: _DN. The algorithm will be described further on the project wiki page: [Algorithm](https://github.com/slowe/routerater/wiki/Algorithm "Algorithm")_
 
 
 
