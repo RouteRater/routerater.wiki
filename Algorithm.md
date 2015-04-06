@@ -1,5 +1,5 @@
 #Overview
-In order to rate cycle routes and capture data about cyclist's experiences (good and bad) we'll need to design an algorithm that takes raw data and makes useful, digestable information out of it. It needs to take into account the context of the data, its granularity and accuracy, and produce something that is both meaningful and presentable.
+In order to rate cycle routes and capture data about cyclist's experiences (good and bad) we'll need to design an algorithm that takes raw data and makes useful  information out of it. It needs to take into account the context of the data, its granularity and accuracy, and produce something that is both meaningful and presentable.
 
 ##Data Elements
 
