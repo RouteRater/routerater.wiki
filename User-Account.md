@@ -1,6 +1,4 @@
-Do you need to have an account to provide a rating or contribute info about your experience? NO.
-
-But if you do have an account:
+A key aspect of the app is that users do not need to set up an account/login in order to provide a rating or contribute info about their experience. The
 
 - the app can remember your journeys and moments,
 - allow you to customise your interaction with the app
