@@ -15,6 +15,7 @@ An _event_ is defined by:
 
 Date-stamp events:
 
+:star: 
 _DN. insert pic of timeline_
 
 What was a happy rating for a stretch of road a few months ago can change with road-works, potholes, lots of things. Some of these changes will be temporary but still influence a rating. When a pothole gets filled in by the council, how do we deal with the historical ratings that complained about it? We don't want to loose them, and the analytics of how quickly an infrastructure issue is fixed is good data, but at the same time the route rating needs to reflect the current situation.
@@ -30,5 +31,5 @@ All of this needs to work with sparse data: potentially lots of events, spread t
 
 Whatever this algorithm is, it will need to be iteratively developed and improved based on real crowdsourced data.
 
-
+:star: 
 _DN. see also: back office_
