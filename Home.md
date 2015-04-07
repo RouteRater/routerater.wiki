@@ -4,8 +4,6 @@ Welcome to _RouteRater_ (working-title), a web-application to help cyclists find
 
 The project originated with an idea developed at the ODI-Leeds #hackmyroute day in Feb 2015. This [blog post](http://slowe.github.io/routerater/blog/Introducing-Route-Rater.html "Introducing Route-Rater") provides more info.
 
-We are currently producing a prototype application for presenting to stakeholders and sponsors in late-April 2015.
-
 ##Quick Navigation
 
 |About|User Interface|Design|

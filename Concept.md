@@ -11,6 +11,16 @@ There are many data sources already in use by existing apps in terms of crowdsou
 - __Support Local Authorities and interest groups to improve infrastructure__  
 There is potential to explore ways in which this data can be made available to Local Authorities to help them understand and improve road and cycle infrastructure.
 
----
+##Approach
 
-:star:_DN. link here to pages describing the original open data event and presentation material outlining the concept_
+Following the initial Open Data Hack event, a short [presentation](https://github.com/slowe/routerater/wiki/Startup-Presentation "Startup presentation") was given to explain the application concept.
+
+The ideas were then developed in several quick design and prototyping sessions. The objective of the prototype was to:
+
+* understand the key purpose and functionality of the application
+* design a simple and engaging user experience for the application
+* understand the technical requirements and issues
+
+
+
+
