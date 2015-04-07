@@ -1,4 +1,4 @@
-#Using the Application
+##How will the app be used?
 
 :star:_DN. include prototype screens / workflow in this section_
 
