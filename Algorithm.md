@@ -10,6 +10,16 @@ This is a complex and very subjective question but we can start to break it down
 
 The answers to these questions will affect how individual ratings provided by cyclists are aggregated into a simple icon display in the application.
 
+###Route Ratings
+
+We want to provide a map of someone's area showing them which bits are easier and which they might want to avoid and let the users contribute their own feedback that helps update the map. Taking inspiration from European ski-route grades, we came up with:
+
+![green](images/green.jpg) Green (Beginner): Off-road/separate to vehicles/gentle gradients  
+![blue](images/blue.jpg) Blue (Intermediate): Some or limited experience. Residential roads/low traffic/slow speeds  
+![red](images/red.jpg) Red (Hard): Busy roads/heavy traffic/filter lanes/big roundabouts/traffic lights  
+![black](images/black.jpg) Black (Extreme): Multi-lane sections/gyratories/lots of experience and luck  
+
+
 ##Data Elements
 
 The first step is understanding all the data elements that we might potentially have access to.
