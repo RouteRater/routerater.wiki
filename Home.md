@@ -6,14 +6,12 @@ The project originated with an idea developed at the ODI-Leeds #hackmyroute day 
 
 We are currently producing a prototype application for presenting to stakeholders and sponsors in late-April 2015.
 
-
 ##Quick Navigation
 
 |About|User Interface|Design|
 |---|---|---|
 |The ideas behind the app. |Using the app and what it looks like.|How it works behind the scenes.|
 |[Concept](https://github.com/slowe/routerater/wiki/Concept "Concept")|[User Interface](https://github.com/slowe/routerater/wiki/User-Interface "User Interface")|[Design](https://github.com/slowe/routerater/wiki/Design "Design")|
-
 
 ##Questions?
 
