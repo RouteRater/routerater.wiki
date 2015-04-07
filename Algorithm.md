@@ -54,7 +54,7 @@ The table below describes these event attributes.
 
 |Attribute|Description|
 |---|---|
-|Type|An Event is described in terms of a pre-defined list of generic types, which will cover the most common scenarios, both good and bad, for example:<br> :smiley: visiting a cafe,<br>:worried: crossing a busy road junction<br><br>A list of all Event Types and their associated graphical icons is maintained on this wiki page: [Event Types](https://github.com/slowe/routerater/wiki/Event-Types "Event Types")
+|Type|An Event is described in terms of a pre-defined list of generic types, which will cover the most common scenarios, both good and bad, for example:<br> :smiley: visiting a cafe,<br>:worried: crossing a busy road junction<br><br>A list of all Event Types and their associated graphical icons is maintained on this wiki page: [Events](https://github.com/slowe/routerater/wiki/Events "Events")
 |Rating|The rating is no more complex than a 3-star scale or equivalent.|
 
 ##Event History
