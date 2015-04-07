@@ -13,7 +13,7 @@ A simple 3-star rating system is used to quantify whether an event or a route is
 The following Event Types can be used to describe a place encountered or an experience whilst cycling.
 
 |Icon|Event Type|
-|---|---|
-||Purchased food e.g.cafe, ice-cream van|
+|:---:|---|
+|![cake](images/cake_sm.png)|Food and drink<br>e.g. stopped at a cafe, ice-cream van|
 ||Nice place to stop for a rest|
 ||Beware Traffic, Busy Road Junction|
