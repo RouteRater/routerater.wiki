@@ -6,10 +6,10 @@ The project originated with an idea developed at the ODI-Leeds #hackmyroute day 
 
 ##Quick Navigation
 
-|About|User Interface|Design|
+|About|Using the App|Design|
 |---|---|---|
 |The ideas behind the app. |Using the app and what it looks like.|How it works behind the scenes.|
-|[Concept](https://github.com/slowe/routerater/wiki/Concept "Concept")|[User Interface](https://github.com/slowe/routerater/wiki/User-Interface "User Interface")|[Design](https://github.com/slowe/routerater/wiki/Design "Design")|
+|[Concept](https://github.com/slowe/routerater/wiki/Concept "Concept")|[Using the App](https://github.com/slowe/routerater/wiki/Using-The-App "Using the App")|[Design](https://github.com/slowe/routerater/wiki/Design "Design")|
 
 ##Questions?
 
