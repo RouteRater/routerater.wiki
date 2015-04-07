@@ -14,4 +14,10 @@ The following icons used in this project are licensed as [Creative Commons – A
 ####Event Types
 
 [cake](https://thenounproject.com/term/cake/102760/) icon by [Dmitriy Podluzny](https://thenounproject.com/podluzny) from the [Noun Project](https://thenounproject.com)
- 
+
+[building](https://thenounproject.com/term/building/108760/) icon by [Arthur Shlain](https://thenounproject.com/ArtZ91) from the [Noun Project](https://thenounproject.com)
+
+[stairs](https://thenounproject.com/term/stairs/3909/) icon by [Katie Westbrook](https://thenounproject.com/katiewestbrook) from the [Noun Project](https://thenounproject.com)
+
+[car](https://thenounproject.com/term/car/116565/) icon by [Alex Nordlicht](https://thenounproject.com/nordlicht) from the [Noun Project](https://thenounproject.com)
+

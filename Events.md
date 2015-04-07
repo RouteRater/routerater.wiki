@@ -15,5 +15,6 @@ The following Event Types can be used to describe a place encountered or an expe
 |Icon|Event Type|
 |:---:|---|
 |![cake](images/cake_sm.png)|Food and drink<br>e.g. stopped at a cafe, ice-cream van|
-||Nice place to stop for a rest|
-||Beware Traffic, Busy Road Junction|
+|![building](images/building_sm.png)|Place of interest<br>e.g. museum, building of historical interest|
+|![car](images/car_sm.png)|Beware traffic, e.g. busy road junction|
+|![stairs](images/stairs_sm.png)|Steps|
