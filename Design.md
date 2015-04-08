@@ -1,6 +1,6 @@
 This section describes how the application is designed. The main functional modules are:
 
-- mapping
+- mapping 
 - rating algorithm
 - user accounts
 - interacting with user / providing notifications
