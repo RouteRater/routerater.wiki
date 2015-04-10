@@ -8,21 +8,36 @@ Did you have a good or bad experience whilst cycling? Our rating system is very 
 |![1star](images/star_sm_yellow.png)|![sad](images/sad_sm.png)|unhappy|
 
 
-##Event Types
+##Moment Types
 
-The following Event Types can be used to describe a place encountered or an experience whilst cycling.
+The following Moment Types can be used to describe a place encountered or an experience whilst cycling.
 
-|Icon|Event Type|
+|Icon|Moment Type|
 |:---:|---|
 |![cake](images/cake_sm.png)|Food and drink<br>e.g. stopped at a cafe, ice-cream van|
 |![building](images/building_sm.png)|Place of interest<br>e.g. museum, building of historical interest|
 |![car](images/car_sm.png)|Beware traffic, e.g. busy road junction|
 |![stairs](images/stairs_sm.png)|Steps|
 
+###Context sensitive Moment Types
+
+The menu of icons representing type of moment is context sensitive; each moment type is weighted according to whether it represents a good or bad experience, so that the icons are presented to user in an order influenced by whether the user has previously rated the moment as good, bad or neutral.
+
+For example, stopping for a cake at a cafe could be weighted 1 to represent a happy moment.
+
+|![happy](images/happy_sm.png)|![ok](images/neutral_sm.png)|![sad](images/sad_sm.png)|
+|:---:|:---:|:---:|
+|1|2|3|
+|![cake](images/cake_sm.png)|![building](images/building_sm.png)|![car](images/car_sm.png)|
+
+The context algorithm could also potentially take into account the last moment types selected by the user, to promote the user's most common types of moment to the front of the menu. (This would require user-specific local storage, cookie-type memory or a user account login.)
+
+A 'More' button gives access to all the possible moment types.
+
 
 ###Additional Descriptions
 
-The original concept centred around keeping the experience of using the app as simple and direct as possible, hence the idea of having a small default set of very generic event types.
+The original concept centred around keeping the experience of using the app as simple and direct as possible, hence the idea of having a small default set of very generic moment types.
 
 However there are many things cyclists (of all abilities) would want to report or know about, and these could be captured in a more detailed UI, for example:
 
@@ -60,4 +75,11 @@ However there are many things cyclists (of all abilities) would want to report o
   * Cycle-friendly cafe
   * Cycle-friendly pub
 
+###Compatibility with CycleStreets
+
+CycleStreets provides an API which would enable us to share moment data. To make our moment data compatible with CycleStreets, an equivalence between Route Rater moment types and CycleStreets Photo Categories would need to be defined.
+
+The table here [http://www.cyclestreets.net/photomap/help/category/](http://www.cyclestreets.net/photomap/help/category/) summarises the current categories of photos used in CycleStreets Photomap.
+
+CycleStreets also published the number of photos submitted in each categeory, here [http://www.cyclestreets.net/photos/categories/](http://www.cyclestreets.net/photos/categories/)
 
