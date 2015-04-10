@@ -18,6 +18,11 @@ The following Moment Types can be used to describe a place encountered or an exp
 |![building](images/building_sm.png)|Place of interest<br>e.g. museum, building of historical interest|
 |![car](images/car_sm.png)|Beware traffic, e.g. busy road junction|
 |![stairs](images/stairs_sm.png)|Steps|
+|![obstruction](images/barricade_sm.png)|Obstruction, Barricade|
+|![uneven road](images/uneven-road_sm.png)|Uneven Road|
+|![road junction](images/road_sm.png)|Road Junction|
+|![wrench](images/wrench_sm.png)|Bike Shop, place where you can get help fixing problems with bike.|
+
 
 ###Context sensitive Moment Types
 

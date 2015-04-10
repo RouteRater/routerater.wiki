@@ -21,3 +21,8 @@ The following icons used in this project are licensed as [Creative Commons – A
 
 [car](https://thenounproject.com/term/car/116565/) icon by [Alex Nordlicht](https://thenounproject.com/nordlicht) from the [Noun Project](https://thenounproject.com)
 
+[obstruction](https://thenounproject.com/term/barricade/28273/) icon by [Dan Hetteix](https://thenounproject.com/DHETTEIX/) from the [Noun Project](https://thenounproject.com)
+
+[wrench](https://thenounproject.com/term/wrench/26922/) icon by [Andy Fuchs](https://thenounproject.com/tiptronic/) from the [Noun Project](https://thenounproject.com)
+
+[uneven road](https://thenounproject.com/term/uneven-road/12520/) icon by [Road Signs](https://thenounproject.com/roadsigns/) from the [Noun Project] ([Public Domain licence](http://creativecommons.org/publicdomain/mark/1.0/))
