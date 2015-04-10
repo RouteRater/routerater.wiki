@@ -25,4 +25,4 @@ The following icons used in this project are licensed as [Creative Commons – A
 
 [wrench](https://thenounproject.com/term/wrench/26922/) icon by [Andy Fuchs](https://thenounproject.com/tiptronic/) from the [Noun Project](https://thenounproject.com)
 
-[uneven road](https://thenounproject.com/term/uneven-road/12520/) icon by [Road Signs](https://thenounproject.com/roadsigns/) from the [Noun Project] ([Public Domain licence](http://creativecommons.org/publicdomain/mark/1.0/))
+[uneven road](https://thenounproject.com/term/uneven-road/12520/) icon by [Road Signs](https://thenounproject.com/roadsigns/) from the [Noun Project](https://thenounproject.com) ([Public Domain licence](http://creativecommons.org/publicdomain/mark/1.0/))
