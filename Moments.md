@@ -1,5 +1,5 @@
-##Event Rating
-A simple 3-star rating system is used to quantify whether an event or a route is a good or bad experience:
+##Rate My Moment
+Did you have a good or bad experience whilst cycling? Our rating system is very simple and direct:
 
 |Rating|Icon|Description|
 |---|:---:|---|
