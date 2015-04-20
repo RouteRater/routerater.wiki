@@ -26,3 +26,13 @@ The following icons used in this project are licensed as [Creative Commons – A
 [wrench](https://thenounproject.com/term/wrench/26922/) icon by [Andy Fuchs](https://thenounproject.com/tiptronic/) from the [Noun Project](https://thenounproject.com)
 
 [uneven road](https://thenounproject.com/term/uneven-road/12520/) icon by [Road Signs](https://thenounproject.com/roadsigns/) from the [Noun Project](https://thenounproject.com) ([Public Domain licence](http://creativecommons.org/publicdomain/mark/1.0/))
+
+[conflict](https://thenounproject.com/term/conflict/4229/) icon by [OCHA Visual Information Unit](https://thenounproject.com/ochaavmu/) from the [Noun Project](https://thenounproject.com) ([Public Domain licence](http://creativecommons.org/publicdomain/mark/1.0/))
+
+[bicycle](https://thenounproject.com/term/bicycle/536/) icon by [not attributed](https://thenounproject.com/term/bicycle/536/) from the [Noun Project](https://thenounproject.com) ([Public Domain licence](http://creativecommons.org/publicdomain/mark/1.0/))
+
+[lighting](https://thenounproject.com/term/street-light/120603/) icon by [Dmitry Mirolyubov](https://thenounproject.com/dmitriy.mir) from the [Noun Project](https://thenounproject.com)
+
+[pub](https://thenounproject.com/term/bar/19849/) icon by [Pieter J. Smits](https://thenounproject.com/pjsmits/) from the [Noun Project](https://thenounproject.com)
+
+[signs](https://thenounproject.com/term/signs/123395/) icon by [Creative Stall](https://thenounproject.com/creativestall/) from the [Noun Project](https://thenounproject.com)

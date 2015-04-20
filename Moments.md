@@ -86,5 +86,23 @@ CycleStreets provides an API which would enable us to share moment data. To make
 
 The table here [http://www.cyclestreets.net/photomap/help/category/](http://www.cyclestreets.net/photomap/help/category/) summarises the current categories of photos used in CycleStreets Photomap.
 
-CycleStreets also published the number of photos submitted in each categeory, here [http://www.cyclestreets.net/photos/categories/](http://www.cyclestreets.net/photos/categories/)
 
+|Icon|Name|CycleStreets|
+|:---:|---|---|
+|![cafe](images/icon_cafe.png)|icon_cafe.png|-|
+|![pub](images/icon_pub.png)|icon_pub.png|-|
+|![destination](images/icon_destinations.png)|icon_destinations.png|destinations|
+|![congestion](images/icon_congestion.png)|icon_congestion.png|congestion|
+|![steps](images/icon_steps.png)|icon_steps.png|-|
+|![obstruction](images/icon_obstructions.png)|icon_obstructions.png|obstructions|
+|![uneven road](images/icon_unevenroad.png)|icon_unevenroad.png|-|
+|![potholes](images/icon_potholes.png)|icon_potholes.png|potholes|
+|![junction](images/icon_junction.png)|icon_junction.png|-|
+|![bikeshops](images/icon_bikeshops.png)|icon_bikeshops.png|bikeshops|
+|![lighting](images/icon_lighting.png)|icon_lighting.png|-|
+|![cycleway](images/icon_cycleways.png)|icon_cycleways.png|cycleways|
+|![incident](images/icon_incident.png)|icon_incident.png|-|
+|![signs](images/icon_signs.png)|icon_signs.png|-|
+
+
+CycleStreets also publish the number of photos submitted in each categeory, here [http://www.cyclestreets.net/photos/categories/](http://www.cyclestreets.net/photos/categories/)
