@@ -1,5 +1,5 @@
 ##Rate My Moment
-Did you have a good or bad experience whilst cycling? Our rating system is very simple and direct:
+Did you have a good or bad experience whilst cycling? Our rating system is very simple:
 
 |Rating|Icon|Description|
 |---|:---:|---|
@@ -14,14 +14,14 @@ The following Moment Types can be used to describe a place encountered or an exp
 
 |Icon|Moment Type|
 |:---:|---|
-|![cake](images/cake_sm.png)|Food and drink<br>e.g. stopped at a cafe, ice-cream van|
-|![building](images/building_sm.png)|Place of interest<br>e.g. museum, building of historical interest|
-|![car](images/car_sm.png)|Beware traffic, e.g. busy road junction|
-|![stairs](images/stairs_sm.png)|Steps|
-|![obstruction](images/barricade_sm.png)|Obstruction, Barricade|
-|![uneven road](images/uneven-road_sm.png)|Uneven Road|
-|![road junction](images/road_sm.png)|Road Junction|
-|![wrench](images/wrench_sm.png)|Bike Shop, place where you can get help fixing problems with bike.|
+|![cafe](images/icon_cafe.png)|Food and drink<br>e.g. stopped at a cafe, ice-cream van|
+|![destinations](images/icon_destinations.png)|Place of interest<br>e.g. museum, building of historical interest|
+|![congestion](images/icon_congestion.png)|Beware traffic, e.g. busy road junction|
+|![steps](images/icon_steps.png)|Steps|
+|![obstructions](images/icon_obstructions.png)|Obstruction, Barricade|
+|![uneven road](images/icon_unevenroad.png)|Uneven Road|
+|![road junction](images/icon_junction.png)|Road Junction|
+|![bike shops](images/icon_bikeshops.png)|Bike Shop, place where you can get help fixing problems with bike.|
 
 
 ###Context sensitive Moment Types
@@ -33,7 +33,7 @@ For example, stopping for a cake at a cafe could be weighted 1 to represent a ha
 |![happy](images/happy_sm.png)|![ok](images/neutral_sm.png)|![sad](images/sad_sm.png)|
 |:---:|:---:|:---:|
 |1|2|3|
-|![cake](images/cake_sm.png)|![building](images/building_sm.png)|![car](images/car_sm.png)|
+|![cafe](images/icon_cafe.png)|![destinations](images/icon_destinations.png)|![congestion](images/icon_congestion.png)|
 
 The context algorithm could also potentially take into account the last moment types selected by the user, to promote the user's most common types of moment to the front of the menu. (This would require user-specific local storage, cookie-type memory or a user account login.)
 
@@ -94,7 +94,7 @@ The table here [http://www.cyclestreets.net/photomap/help/category/](http://www.
 |![destination](images/icon_destinations.png)|icon_destinations.png|destinations|
 |![congestion](images/icon_congestion.png)|icon_congestion.png|congestion|
 |![steps](images/icon_steps.png)|icon_steps.png|-|
-|![obstruction](images/icon_obstructions.png)|icon_obstructions.png|obstructions|
+|![obstructions](images/icon_obstructions.png)|icon_obstructions.png|obstructions|
 |![uneven road](images/icon_unevenroad.png)|icon_unevenroad.png|-|
 |![potholes](images/icon_potholes.png)|icon_potholes.png|potholes|
 |![junction](images/icon_junction.png)|icon_junction.png|-|
